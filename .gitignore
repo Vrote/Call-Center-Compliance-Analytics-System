@@ -1,0 +1,22 @@
+# Python and environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Workspace and temporary files
+.vscode/
+.idea/
+.DS_Store
+.gemini/
+
+# Data and Databases
+chroma_db/
+*.mp3
+
+# Markdown files
+*.md
+!README.md
